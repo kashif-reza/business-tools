@@ -14,7 +14,7 @@
 
 ## Deploy on Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kashif-reza/ijm-business-tools)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kashif-reza/business-tools)
 
 Vercel automatically detects Vite. No extra config needed.
 

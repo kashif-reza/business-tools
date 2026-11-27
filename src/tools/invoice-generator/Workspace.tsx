@@ -15,7 +15,7 @@ const ACCENT_STYLES: Record<
   lime: {
     banner: "bg-primary text-primary-foreground",
     badge: "bg-primary/25 text-foreground",
-    label: "IJM Lime",
+    label: "Lime",
   },
   ink: {
     banner: "bg-foreground text-background",
